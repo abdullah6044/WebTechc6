@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Javascript Events Example
+	</title>
+	<script>
+		function pageLoaded(){
+			alert("Page Loaded!");
+		}
+		function buttonClicked(){
+			alert("Button Clicked!");
+		}
+		function inputFocused(){
+			alert("Input Box Focused!");
+		}
+		function mouseOverText(){
+			alert("Mouse Over the Text!");
+		}
+		function formSubmitted(){
+			alert("Form Submitted!");
+		}
+	</script>
+	</head>
+		<body onload="pageLoaded()">
+			<h2 onmouseover="mouseOverText()">Move mouse over this text</h2>
+			<br>
+			<input type="text" placeholder="Click here" onfocus="inputFocused()">
+			<br><br>
+			<button onclick="buttonClicked()">Click Me</button>	
+			<br><br>
+			<form onsubmit="formSubmitted()">
+				<input type="submit" value=""Submit Form>
+			</form>
+		</body>
+	<body>
+		<script>
+			var num = prompt("Enter a number : ");
+			for(var i=1; i<=10; i++){
+				document.write(num + "x" + i + " = " + (num * i) + "<br>");
+			}
+		</script>
+	</body>
+</html>

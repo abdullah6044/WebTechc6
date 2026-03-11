@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Simple Registration Form
+	</title>
+	
+		<script>
+			function validateform(){
+				var name=document.getElementById("name").value;
+				var email=document.getElementById("email").value;
+				var password=document.getElementById("password").value;
+				var phone=document.getElementById("phone").value;
+				if(name==""){
+					alert("Name must be filled out");
+					return false;
+				}
+				if(email==""){
+					alert("Email must be filled out");
+					return false;
+				}
+				if(password.length<8){
+					alert("Password must be at least 8 characters");
+					return false;
+				}
+				if(isNaN(phone)||phone.length !=10){
+					alert("Enter valid 10-digit phone number");
+					return false;
+				}
+				alert("Registration Successful!");
+				return true;
+			}
+		
+		</script>
+	</head>
+
+	</body>
+	<h2>Registration Form</h2>
+	<form onsubmit="return validateform()">
+		Name: <br>
+		<input type="text" id="name"><br><br>
+
+		Email: <br>
+		<input type="text" id="email"><br><br>
+
+		Password: <br>
+		<input type="text" id="password"><br><br>
+
+		Phone: <br>
+		<input type="text" id="phone"><br><br>
+
+		<input type="submit" value = "Register">
+
+	</form>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Simple Form</title>
+	<style>
+		body {
+			background-color: beige;
+			color: black;
+		}
+	</style>
+</head>
+
+<body>
+		<h2>Sample Form</h2>
+		<form>
+			Name: <input type = "text" name = "name" > <br> <br>
+
+			Password: <input type = "password" id="myPassword" name="password">
+			<button type="button" onclick="var x=document.getElementById('myPassword');
+				if(x.type == 'password') {
+					x.type='text';} 
+				else {
+					x.type='password';} "
+				></button>
+				<br><br>
+
+			About You: <br>
+			<textarea name = "about" rows="4" cols="30"></textarea><br><br>
+
+			Choose Your Hobbies: <br>
+			<input type="checkbox" name="hobby" value="Reading">Reading <br>
+			<input type="checkbox" name="hobby" value="Travelling">Travelling <br>
+			<input type="checkbox" name="hobby" value="Gaming">Gaming <br>
+
+			Gender: <br>
+			<input type="radio" name="gender" value="Male">Male <br>
+			<input type="radio" name="gender" value="Female">Female <br>
+
+			Programming Languages:
+			<select name="skills">
+				<option value="html">HTML</option>
+				<option value="css">CSS</option>
+				<option value="javascript">JavaScript</option>
+				<option value="python">Python</option>
+				<option value="java">Java</option>
+				<option value="ubuntu">Ubuntu</option>
+				</select><br><br>
+
+				Upload Your Photo: <input type="file" name="photo"><br><br>
+				<input type="submit" value="Submit">
+				<input type="reset" value="Reset"><br><br>
+
+		</form>
+</body>
+</html>

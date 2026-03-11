@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1772179182 source:d:\mecs_abdullah\infix\main.c
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+
